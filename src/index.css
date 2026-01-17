@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 20 10% 15%;
+
+    --card: 40 40% 98%;
+    --card-foreground: 20 10% 15%;
+
+    --popover: 40 40% 98%;
+    --popover-foreground: 20 10% 15%;
+
+    --primary: 24 60% 45%;
+    --primary-foreground: 40 40% 98%;
+
+    --secondary: 35 30% 90%;
+    --secondary-foreground: 20 10% 20%;
+
+    --muted: 35 20% 92%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 24 70% 50%;
+    --accent-foreground: 40 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 24 60% 45%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 40 30% 94%;
+    --sidebar-foreground: 20 10% 25%;
+    --sidebar-primary: 24 60% 45%;
+    --sidebar-primary-foreground: 40 40% 98%;
+    --sidebar-accent: 35 25% 88%;
+    --sidebar-accent-foreground: 20 10% 20%;
+    --sidebar-border: 35 20% 82%;
+    --sidebar-ring: 24 60% 45%;
+  }
+
+  .dark {
+    --background: 20 15% 10%;
+    --foreground: 40 20% 90%;
+
+    --card: 20 15% 13%;
+    --card-foreground: 40 20% 90%;
+
+    --popover: 20 15% 13%;
+    --popover-foreground: 40 20% 90%;
+
+    --primary: 24 65% 55%;
+    --primary-foreground: 20 15% 10%;
+
+    --secondary: 20 12% 18%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 20 12% 18%;
+    --muted-foreground: 35 15% 55%;
+
+    --accent: 24 70% 55%;
+    --accent-foreground: 20 15% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 20 12% 22%;
+    --input: 20 12% 22%;
+    --ring: 24 65% 55%;
+
+    --sidebar-background: 20 15% 12%;
+    --sidebar-foreground: 40 20% 85%;
+    --sidebar-primary: 24 65% 55%;
+    --sidebar-primary-foreground: 20 15% 10%;
+    --sidebar-accent: 20 12% 20%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 20 12% 20%;
+    --sidebar-ring: 24 65% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-sans {
+    font-family: 'Source Sans 3', sans-serif;
+  }
+}
